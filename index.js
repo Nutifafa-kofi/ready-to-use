@@ -1,5 +1,6 @@
 const arr = [3, 7, 2, 9, 5];
 
+// this function returns the second largest number from the given array
 function secondLargest(arr) {
   let largest = arr[0];
   let secondLargest = arr[1];
@@ -20,10 +21,11 @@ function secondLargest(arr) {
       secondLargest = num;
     }
   }
-  console.log(secondLargest);
+  return secondLargest;
 }
-secondLargest(arr);
+console.log(secondLargest(arr));
 
+// this function returns the reversed of a string
 function reverseString(str) {
   let reversed = "";
   for (let i = str.length - 1; i >= 0; i--) {
